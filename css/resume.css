@@ -1,150 +1,506 @@
 :root {
-    --primary-blue: #0056b3;
-    --text-dark: #2c3e50;
-    --text-muted: #6c757d;
+  --navy-header: #1F497D;
+  --navy-dark: #1A2A3A;
+  --slate-accent: #3D5A80;
+  --steel-light: #9DB4C0;
+  --meta-light: #CBD5E1;
+  --banner-body: #EEF2F6;
+  --sidebar-bg: #F4F7F9;
+  --sidebar-border: #E1E8ED;
+  --divider-gray: #DEE2E6;
+  --card-bg: #F8FAFC;
+  --card-border: #DCE3EA;
+  --highlight-blue: #4F81BD;
+  --text-main: #2B2B2B;
+  --text-sidebar: #4B4B4B;
+  --text-muted: #666666;
+  --text-role: #3C3C3C;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
-    background-color: #f0f2f5;
-    font-family: 'Inter', sans-serif;
-    color: var(--text-dark);
+  background-color: #eef1f5;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-main);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
 }
 
+/* US Letter page canvas (8.5in x 11in) with exact DOCX margins */
 .resume-paper {
-    background: white;
-    padding: 40px;
-    border-radius: 4px;
-    max-width: 900px;
-    margin: 0 auto;
+  width: 8.5in;
+  min-height: 11in;
+  background: #ffffff;
+  padding: 0.33in 0.44in;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8pt;
+  line-height: 1.15;
+  color: var(--text-main);
+  border-radius: 2px;
 }
 
-.profile-img {
-    width: 110px;
-    height: 110px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid white;
+/* ---------------- HEADER BANNER ---------------- */
+.resume-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--navy-header);
+  color: #ffffff;
+  padding: 9px 12px 9px 14px;
+  margin-bottom: 4px;
 }
 
-.edu-logo {
-    height: 60px;
+.header-text {
+  flex: 1;
+  padding-right: 12px;
 }
 
-.section-title {
-    font-size: 1.1rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    color: var(--primary-blue);
-    border-bottom: 2px solid var(--primary-blue);
-    padding-bottom: 5px;
-    margin-bottom: 15px;
+.candidate-name {
+  margin: 0 0 2px 0;
+  font-size: 18.5pt;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  line-height: 1.05;
+  color: #ffffff;
+  text-transform: uppercase;
 }
 
-.award-list {
-    font-size: 0.9rem;
+.candidate-title {
+  margin: 0 0 3px 0;
+  font-size: 9.5pt;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--steel-light);
 }
 
-.award-list li {
-    margin-bottom: 8px;
+.candidate-meta {
+  margin: 0 0 6px 0;
+  font-size: 7.5pt;
+  line-height: 1.1;
+  color: var(--meta-light);
 }
 
-.skill-group h6 {
-    font-size: 0.85rem;
-    font-weight: 700;
-    margin-top: 10px;
-    margin-bottom: 2px;
+.candidate-meta a {
+  color: inherit;
+  text-decoration: none;
 }
 
-.skill-group p {
-    font-size: 0.85rem;
-    color: var(--text-muted);
+.candidate-meta a:hover {
+  text-decoration: underline;
 }
 
-.contact-info {
-    font-size: 0.9rem;
+.header-highlights {
+  margin: 0;
 }
 
-/* --- PRINT LOGIC --- */
+.highlight-line {
+  margin: 0 0 2px 0;
+  font-size: 8pt;
+  line-height: 1.15;
+  color: var(--banner-body);
+}
+
+.highlight-line:last-child {
+  margin-bottom: 0;
+}
+
+.hl-white {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.hl-accent {
+  color: var(--steel-light);
+  font-weight: 700;
+}
+
+.header-photo {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-left: 6px;
+}
+
+.profile-photo {
+  width: 1.18in;
+  height: 1.18in;
+  object-fit: cover;
+  display: block;
+  border-radius: 3px;
+}
+
+/* ---------------- TWO-COLUMN BODY ---------------- */
+.resume-body {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+}
+
+/* LEFT SIDEBAR (~22.5% matching 2467 / 10968 dxa) */
+.resume-sidebar {
+  width: 22.5%;
+  flex: 0 0 22.5%;
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--sidebar-border);
+  padding: 8px 10px 8px 10px;
+}
+
+.sidebar-section {
+  margin-bottom: 10px;
+}
+
+.sidebar-section:last-child {
+  margin-bottom: 0;
+}
+
+.sidebar-heading {
+  margin: 0 0 5px 0;
+  padding-bottom: 2px;
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--navy-dark);
+  text-transform: uppercase;
+  border-bottom: 1.25px solid var(--slate-accent);
+  line-height: 1.1;
+}
+
+.edu-block {
+  margin: 2px 0 0 0;
+  font-size: 8pt;
+  line-height: 1.2;
+}
+
+.edu-degree {
+  font-size: 8.5pt;
+  color: var(--navy-dark);
+  font-weight: 700;
+}
+
+.edu-major {
+  color: var(--text-main);
+}
+
+.edu-uni {
+  color: var(--text-muted);
+}
+
+.recognition-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.recognition-list li {
+  position: relative;
+  padding-left: 10px;
+  margin-bottom: 3px;
+  font-size: 8pt;
+  line-height: 1.18;
+  color: #444444;
+}
+
+.recognition-list li:last-child {
+  margin-bottom: 0;
+}
+
+.recognition-list li::before {
+  content: "\2022";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--slate-accent);
+  font-weight: 700;
+}
+
+.recognition-list strong {
+  color: var(--navy-dark);
+  font-weight: 700;
+}
+
+.skill-group {
+  margin-bottom: 4.5px;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.skill-label {
+  margin: 0 0 1px 0;
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--navy-dark);
+  line-height: 1.15;
+}
+
+.skill-items {
+  margin: 0;
+  font-size: 8pt;
+  line-height: 1.18;
+  color: var(--text-sidebar);
+}
+
+.interests-text {
+  margin: 2px 0 0 0;
+  font-size: 8pt;
+  line-height: 1.2;
+  color: var(--text-sidebar);
+}
+
+/* RIGHT MAIN COLUMN (~77.5% matching 8501 / 10968 dxa) */
+.resume-main {
+  width: 77.5%;
+  flex: 1;
+  padding: 8px 6px 8px 11px;
+}
+
+.main-section {
+  margin-bottom: 8px;
+}
+
+.main-section:last-child {
+  margin-bottom: 0;
+}
+
+.main-heading {
+  margin: 0 0 5px 0;
+  padding-bottom: 2px;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: var(--slate-accent);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--divider-gray);
+  line-height: 1.1;
+}
+
+.summary-text {
+  margin: 0;
+  font-size: 8pt;
+  line-height: 1.18;
+  color: var(--text-main);
+}
+
+/* Experience Summary 3-Card Row */
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin: 4px auto 2px auto;
+  width: 88%;
+}
+
+.exp-card {
+  background-color: var(--card-bg);
+  border: 0.75px solid var(--card-border);
+  padding: 4px 7px;
+  line-height: 1.2;
+}
+
+.exp-company {
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--navy-dark);
+}
+
+.exp-period {
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--slate-accent);
+}
+
+.exp-role {
+  font-size: 8pt;
+  color: var(--text-role);
+}
+
+/* Project Expertise */
+.project-group {
+  margin-bottom: 6px;
+}
+
+.project-group:last-child {
+  margin-bottom: 0;
+}
+
+.project-org {
+  margin: 0 0 3px 0;
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--navy-dark);
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.project-sub {
+  margin-bottom: 5px;
+}
+
+.project-sub:last-child {
+  margin-bottom: 0;
+}
+
+.project-subtitle {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 2px 0 3px 4px;
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--navy-dark);
+  line-height: 1.18;
+}
+
+.check-icon {
+  color: var(--navy-dark);
+  font-size: 8.5pt;
+  flex-shrink: 0;
+}
+
+.role-tag {
+  font-size: 8pt;
+  font-weight: 700;
+  color: var(--slate-accent);
+}
+
+.project-bullets {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.project-bullets li {
+  position: relative;
+  padding-left: 11px;
+  margin-bottom: 2.5px;
+  font-size: 8pt;
+  line-height: 1.17;
+  color: var(--text-main);
+}
+
+.project-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.project-bullets.compact-bullets li {
+  margin-bottom: 2px;
+}
+
+.project-bullets li::before {
+  content: "\25AA";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--navy-header);
+  font-size: 8pt;
+  line-height: 1.17;
+}
+
+.bullet-lead {
+  color: var(--navy-header);
+  font-weight: 700;
+}
+
+.tool-highlight {
+  color: var(--highlight-blue);
+  font-weight: 700;
+}
+
+.inline-bold {
+  color: var(--text-main);
+  font-weight: 700;
+}
+
+/* ---------------- PRINT / SAVE AS PDF ---------------- */
+@page {
+  size: letter;
+  margin: 0.33in 0.44in;
+}
+
 @media print {
-    body {
-        background: white !important;
-    }
-    .resume-paper {
-        margin: 0 !important;
-        padding: 0 !important;
-        box-shadow: none !important;
-        max-width: 100% !important;
-    }
-    .d-print-none {
-        display: none !important;
-    }
-    /* Set PDF Margins */
-    @page {
-        margin: 1.5cm;
-    }
-    .text-primary {
-        color: var(--primary-blue) !important;
-        -webkit-print-color-adjust: exact;
-    }
-    .bg-light {
-        background-color: #f8f9fa !important;
-        -webkit-print-color-adjust: exact;
-    }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .d-print-none {
+    display: none !important;
+  }
+
+  .resume-paper {
+    width: 100% !important;
+    min-height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+  }
+
+  .resume-header,
+  .resume-body,
+  .exp-card,
+  .project-sub {
+    break-inside: avoid;
+  }
 }
 
-/* 1. Reset the fixed width for screens smaller than the A4 size */
-@media screen and (max-width: 210mm) {
-    .resume-paper {
-        width: 100% !important;
-        margin: 0 !important;
-        box-shadow: none !important;
-    }
+/* ---------------- RESPONSIVE MOBILE VIEW ---------------- */
+@media screen and (max-width: 8.7in) {
+  .resume-paper {
+    width: 100%;
+    min-height: auto;
+    padding: 16px;
+    margin: 0 !important;
+    box-shadow: none !important;
+  }
 }
 
-/* 2. Force the Table Cells to stack on top of each other on Mobile */
-@media screen and (max-width: 600px) {
-    /* Target the main tables */
-    #resume-content table, 
-    #resume-content tbody, 
-    #resume-content tr, 
-    #resume-content td {
-        display: block !important;
-        width: 100% !important;
-    }
+@media screen and (max-width: 680px) {
+  .resume-header {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 16px;
+    gap: 12px;
+  }
 
-    /* Adjust the header image alignment */
-    #resume-content td[align="center"] {
-        text-align: center !important;
-        padding: 20px 0 10px 0 !important;
-    }
+  .header-text {
+    padding-right: 0;
+  }
 
-    /* Fix the Sidebar (Education/Skills) */
-    #resume-content td[width="30%"] {
-        border-right: none !important;
-        border-bottom: 2px solid #e1e8ed !important;
-        background-color: #f8f9fa !important;
-    }
+  .header-photo {
+    padding-left: 0;
+    justify-content: center;
+  }
 
-    /* Fix the Experience Summary 3-column table */
-    #resume-content table table td {
-        display: block !important;
-        width: 100% !important;
-        margin-bottom: 15px;
-        border-bottom: 1px dashed #eee;
-    }
+  .resume-body {
+    flex-direction: column;
+  }
 
-    /* Make text more readable on small screens */
-    h1 {
-        font-size: 20pt !important;
-        text-align: center;
-    }
-    h4 {
-        text-align: center;
-    }
-    
-    /* Center the contact info table on mobile */
-    #resume-content td[width="25%"] table {
-        margin: 0 auto;
-        text-align: center;
-    }
+  .resume-sidebar {
+    width: 100%;
+    flex: none;
+    border-right: none;
+    border-bottom: 1px solid var(--sidebar-border);
+    padding: 14px;
+  }
+
+  .resume-main {
+    width: 100%;
+    padding: 14px 4px;
+  }
+
+  .exp-grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
 }
