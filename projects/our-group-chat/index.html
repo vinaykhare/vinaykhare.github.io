@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Group Chat | Flutter &amp; Java Full-Stack Prototype</title>
+    <link rel="icon" type="image/png" href="../../assets/pp.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="../../css/project.css" rel="stylesheet">
+</head>
+
+<body class="theme-groupchat">
+
+    <nav class="navbar navbar-expand-lg project-nav sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="../../#apps"><i class="fas fa-arrow-left me-2"></i> Vinay Khare</a>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="https://github.com/vinaykhare/our_group_chat" target="_blank" rel="noopener"
+                    class="btn btn-sm btn-primary rounded-pill px-3">
+                    <i class="fab fa-github me-1"></i> Source Code
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero text-center">
+        <div class="container">
+            <div class="project-logo-icon mx-auto mb-4">
+                <i class="fas fa-comments"></i>
+            </div>
+            <h1 class="display-4 fw-bold mb-3">Our Group Chat</h1>
+            <p class="lead opacity-90 mb-4 mx-auto" style="max-width: 660px;">
+                A full-stack group messaging experiment pairing a cross-platform Flutter client (with Firebase
+                integration) and a companion Java/Maven backend server.
+            </p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap mb-4">
+                <span class="meta-pill"><i class="fas fa-mobile-screen"></i> Flutter &amp; Dart</span>
+                <span class="meta-pill"><i class="fab fa-java"></i> Java / Maven</span>
+                <span class="meta-pill"><i class="fas fa-fire"></i> Firebase</span>
+                <span class="meta-pill"><i class="fas fa-scale-balanced"></i> Apache 2.0</span>
+            </div>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="https://github.com/vinaykhare/our_group_chat" target="_blank" rel="noopener"
+                    class="btn btn-light text-dark btn-pill shadow-sm">
+                    <i class="fab fa-github me-2"></i> View on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container py-3">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-primary bg-opacity-10 text-primary mx-auto"><i class="fas fa-layer-group"></i></div>
+                        <h5 class="fw-bold">Multi-Platform Flutter Client</h5>
+                        <p class="text-muted small mb-0">Organized into <code>Model/</code>, <code>Pages/</code>, and <code>Widgets/</code> targeting Android, iOS, Web, and desktop platforms.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-success bg-opacity-10 text-success mx-auto"><i class="fas fa-server"></i></div>
+                        <h5 class="fw-bold">Companion Java Server</h5>
+                        <p class="text-muted small mb-0">Separate Maven-managed project (<code>our_group_chat_server/</code>) structured for backend API and messaging workflows.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-warning bg-opacity-10 text-warning mx-auto"><i class="fas fa-fire"></i></div>
+                        <h5 class="fw-bold">Firebase Integration</h5>
+                        <p class="text-muted small mb-0">Configured with <code>firebase_options.dart</code> to connect the Flutter app with cloud services.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="arch-section py-5">
+        <div class="container py-3">
+            <div class="text-center mb-4">
+                <span class="section-eyebrow">System Design</span>
+                <h2 class="fw-bold mb-2">Client–Server Architecture</h2>
+            </div>
+
+            <div class="diagram-card">
+                <div class="mermaid">
+flowchart LR
+    subgraph Client["our_group_chat_app (Flutter)"]
+        direction TB
+        P["Pages &amp; Widgets"] --> M["Models &amp; State"]
+    end
+
+    Client <--> FB["Firebase Services<br/>(firebase_options.dart)"]
+    Client <--> SRV["our_group_chat_server<br/>(Java / Maven Backend)"]
+                </div>
+                <p class="diagram-caption">
+                    Mono-repo containing both the cross-platform Flutter app and the Java/Maven server module.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="downloads" class="py-5">
+        <div class="container py-3">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="release-card" data-github-releases="our_group_chat">
+                        <div class="text-center text-muted small py-2">
+                            <i class="fas fa-spinner fa-spin me-2"></i> Checking GitHub Releases...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="project-footer text-center py-4">
+        <div class="container">
+            <p class="mb-1">&copy; PROMAXBIZ | Vinay Kumar Khare</p>
+            <p class="small mb-0">
+                <a href="../../#apps">Back to Portfolio</a> &nbsp;&middot;&nbsp;
+                <a href="https://github.com/vinaykhare/our_group_chat" target="_blank" rel="noopener">GitHub Repository</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <script>mermaid.initialize({ startOnLoad: true, theme: 'neutral', securityLevel: 'strict' });</script>
+    <script src="../../js/github-releases.js"></script>
+</body>
+
+</html>

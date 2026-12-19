@@ -1,77 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ChainPlay | Habit & Activity Tracker</title>
+    <title>ChainPlay | Habit &amp; Activity Tracker</title>
     <link rel="icon" type="image/png" href="../assets/chainplay.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #1e293b; }
-        .hero { background: linear-gradient(135deg, #10b981 0%, #047857 100%); color: white; padding: 100px 0; }
-        .feature-icon { width: 60px; height: 60px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-bottom: 20px; }
-        .btn-custom { border-radius: 50px; padding: 12px 30px; font-weight: 600; }
-    </style>
+    <link href="../css/project.css" rel="stylesheet">
 </head>
-<body>
 
-    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+<body class="theme-chainplay">
+
+    <nav class="navbar navbar-expand-lg project-nav sticky-top py-3">
         <div class="container">
-            <a class="navbar-brand fw-bold text-success" href="/#apps"><i class="fas fa-arrow-left me-2"></i> Vinay Khare</a>
-            <div class="ms-auto">
-                <a href="privacypolicy" class="nav-link text-muted">Privacy Policy</a>
+            <a class="navbar-brand" href="../#apps"><i class="fas fa-arrow-left me-2"></i> Vinay Khare</a>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="privacypolicy" class="nav-link text-muted small">Privacy Policy</a>
+                <a href="https://github.com/vinaykhare/chainplay" target="_blank" rel="noopener"
+                    class="btn btn-sm btn-success rounded-pill px-3">
+                    <i class="fab fa-github me-1"></i> Source Code
+                </a>
             </div>
         </div>
     </nav>
 
-    <section class="hero text-center">
+    <section class="project-hero text-center">
         <div class="container">
-            <!-- <div class="bg-white bg-opacity-25 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-4" style="width: 100px; height: 100px;">
-                <i class="fas fa-link fa-3x"></i>
-            </div> -->
-            <img src="../assets/chainplay.png" alt="ChainPlay" height="80" style="border-radius: 50%" />
+            <img src="../assets/chainplay.png" alt="ChainPlay" class="project-logo rounded-circle mb-4" />
             <h1 class="display-4 fw-bold mb-3">ChainPlay</h1>
-            <p class="lead opacity-90 mb-5 mx-auto" style="max-width: 600px;">
-                Don't break the chain. A powerful productivity application designed to help you track activities, build strong habits, and maintain your momentum.
+            <p class="lead opacity-90 mb-4 mx-auto" style="max-width: 660px;">
+                Chain the Activities with Timers (CAT). Build a guided sequence of timed or manual activities, play
+                through them hands-free, track your streaks, and share chains as portable <code>.cat</code> files.
             </p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap mb-4">
+                <span class="meta-pill"><i class="fab fa-android"></i> Google Play Live</span>
+                <span class="meta-pill"><i class="fas fa-code"></i> Flutter &amp; Dart</span>
+                <span class="meta-pill"><i class="fas fa-scale-balanced"></i> GPL-3.0</span>
+                <span class="meta-pill" data-github-version="chainplay"><i class="fas fa-tag"></i> Checking release...</span>
+            </div>
             <div class="d-flex justify-content-center gap-3 flex-wrap">
-                <a href="https://play.google.com/store/apps/details?id=com.promaxbiz.chain_activities" target="_blank" class="btn btn-light text-success btn-custom shadow-sm">
+                <a href="https://play.google.com/store/apps/details?id=com.promaxbiz.chain_activities" target="_blank"
+                    rel="noopener" class="btn btn-light text-success btn-pill shadow-sm">
                     <i class="fab fa-google-play me-2"></i> Get it on Google Play
+                </a>
+                <a href="https://github.com/vinaykhare/chainplay" target="_blank" rel="noopener"
+                    class="btn btn-outline-light btn-pill">
+                    <i class="fab fa-github me-2"></i> View on GitHub
                 </a>
             </div>
         </div>
     </section>
 
     <section class="py-5">
-        <div class="container py-5">
-            <h2 class="text-center fw-bold mb-5">Build Better Habits</h2>
+        <div class="container py-3">
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">Capabilities</span>
+                <h2 class="fw-bold mb-2">Build Better Habits</h2>
+            </div>
             <div class="row g-4">
-                <div class="col-md-4 text-center">
-                    <div class="feature-icon bg-success bg-opacity-10 text-success mx-auto"><i class="fas fa-calendar-check"></i></div>
-                    <h5 class="fw-bold">Visual Streaks</h5>
-                    <p class="text-muted">Visualize your progress with satisfying streak chains that keep you motivated to push forward every day.</p>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-success bg-opacity-10 text-success mx-auto"><i class="fas fa-calendar-check"></i></div>
+                        <h5 class="fw-bold">Chained Timer Sequences</h5>
+                        <p class="text-muted small mb-0">Auto-advance timed activities or pause for manual completion on zero-duration steps—ideal for workouts and routines.</p>
+                    </div>
                 </div>
-                <div class="col-md-4 text-center">
-                    <div class="feature-icon bg-info bg-opacity-10 text-info mx-auto"><i class="fas fa-chart-pie"></i></div>
-                    <h5 class="fw-bold">Activity Insights</h5>
-                    <p class="text-muted">Analyze your consistency over time with beautiful charts and historical activity logs.</p>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-info bg-opacity-10 text-info mx-auto"><i class="fas fa-chart-pie"></i></div>
+                        <h5 class="fw-bold">History &amp; Resume State</h5>
+                        <p class="text-muted small mb-0">Pause mid-chain and resume directly from the home tile. Completed runs automatically log to Chain Execution History.</p>
+                    </div>
                 </div>
-                <div class="col-md-4 text-center">
-                    <div class="feature-icon bg-danger bg-opacity-10 text-danger mx-auto"><i class="fas fa-bell"></i></div>
-                    <h5 class="fw-bold">Smart Reminders</h5>
-                    <p class="text-muted">Set custom notifications to ensure you never accidentally break your hard-earned chain.</p>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-danger bg-opacity-10 text-danger mx-auto"><i class="fas fa-share-nodes"></i></div>
+                        <h5 class="fw-bold">TTS, Reminders &amp; <code>.cat</code> Share</h5>
+                        <p class="text-muted small mb-0">Smart reminders, spoken progress cues, and portable <code>.cat</code> files so you can share or import activity chains.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="bg-dark text-white-50 text-center py-4">
+    <section class="arch-section py-5">
+        <div class="container py-3">
+            <div class="text-center mb-4">
+                <span class="section-eyebrow">System Design</span>
+                <h2 class="fw-bold mb-2">App Structure &amp; Execution Flow</h2>
+                <p class="text-muted mx-auto" style="max-width: 680px;">
+                    Offline-first Flutter architecture organized around Chain/Activity domain models and dedicated
+                    helper modules for persistence, TTS, and notifications.
+                </p>
+            </div>
+
+            <div class="diagram-card">
+                <div class="mermaid">
+flowchart LR
+    subgraph UI["Screens &amp; Widgets"]
+        direction TB
+        H["Home Screen<br/>(Chain List / Resume)"]
+        D["Chain Details<br/>(Edit, Favorite, History)"]
+        P["Chain Execution<br/>(Play / Pause / Force Complete)"]
+    end
+
+    UI --> MOD["Domain Models<br/>(Chain, Activity, ChainActivity, ChainList)"]
+    MOD --> HLP["Helper Layer (lib/helpers)"]
+
+    subgraph Helpers["Local &amp; Device Helpers"]
+        direction TB
+        DB["db_helper.dart<br/>(Local Database)"]
+        TTS["tts_state.dart<br/>(Voice Cues)"]
+        NOTIF["notification_helper.dart<br/>(Smart Reminders)"]
+        CAT["*.cat File<br/>Import / Export"]
+    end
+
+    HLP --> Helpers
+                </div>
+                <p class="diagram-caption">
+                    Supports swipe-to-delete, sample chain templates on first launch, and pause/resume state persisted across screen navigation.
+                </p>
+            </div>
+
+            <div class="row g-3 mt-4 justify-content-center text-center">
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-mobile-screen text-success"></i> Flutter &amp; Dart</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-database text-primary"></i> Local DB (db_helper)</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-volume-up text-warning"></i> Text-to-Speech</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-bell text-danger"></i> Local Notifications</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-file-export text-info"></i> .cat Share Format</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="downloads" class="py-5">
+        <div class="container py-3">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="text-center mb-4">
+                        <span class="section-eyebrow">Releases</span>
+                        <h2 class="fw-bold mb-2">Play Store &amp; GitHub Releases</h2>
+                        <p class="text-muted mb-0">
+                            Install from Google Play above, or check GitHub Releases for direct APK builds as they are published.
+                        </p>
+                    </div>
+                    <div class="release-card" data-github-releases="chainplay">
+                        <div class="text-center text-muted small py-2">
+                            <i class="fas fa-spinner fa-spin me-2"></i> Checking GitHub Releases...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="project-footer text-center py-4">
         <div class="container">
-            <p class="mb-2">&copy; PROMAXBIZ | Vinay Khare</p>
-            <a href="privacypolicy" class="text-white-50 text-decoration-none small">Privacy Policy</a>
+            <p class="mb-1">&copy; PROMAXBIZ | Vinay Khare</p>
+            <p class="small mb-0">
+                <a href="../#apps">Back to Portfolio</a> &nbsp;&middot;&nbsp;
+                <a href="privacypolicy">Privacy Policy</a> &nbsp;&middot;&nbsp;
+                <a href="https://github.com/vinaykhare/chainplay" target="_blank" rel="noopener">GitHub Repository</a>
+            </p>
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <script>mermaid.initialize({ startOnLoad: true, theme: 'neutral', securityLevel: 'strict' });</script>
+    <script src="../js/github-releases.js"></script>
 </body>
+
 </html>

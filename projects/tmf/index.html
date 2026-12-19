@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMF ODA Canvas Workspace | Telecom OSS Architecture</title>
+    <link rel="icon" type="image/png" href="../../assets/pp.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="../../css/project.css" rel="stylesheet">
+</head>
+
+<body class="theme-tmf">
+
+    <nav class="navbar navbar-expand-lg project-nav sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="../../#apps"><i class="fas fa-arrow-left me-2"></i> Vinay Khare</a>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="https://vinaykhare.github.io/tmf/notes/oda-notes.html" target="_blank" rel="noopener"
+                    class="nav-link text-dark fw-semibold small">
+                    <i class="fas fa-book-open me-1"></i> Interactive Runbook
+                </a>
+                <a href="https://github.com/vinaykhare/tmf" target="_blank" rel="noopener"
+                    class="btn btn-sm btn-primary rounded-pill px-3">
+                    <i class="fab fa-github me-1"></i> Source Code
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-hero text-center">
+        <div class="container">
+            <div class="project-logo-icon mx-auto mb-4">
+                <i class="fas fa-diagram-project"></i>
+            </div>
+            <h1 class="display-4 fw-bold mb-3">TMF ODA Canvas Workspace</h1>
+            <p class="lead opacity-90 mb-4 mx-auto" style="max-width: 700px;">
+                Hands-on lab and Python automation toolchain for running the TM Forum ODA Canvas on a local Kind
+                cluster (Podman/WSL) and building standards-compliant ODA components exposing TMF633 and TMF641 Open APIs.
+            </p>
+            <div class="d-flex justify-content-center gap-2 flex-wrap mb-4">
+                <span class="meta-pill"><i class="fab fa-python"></i> Python Toolchain</span>
+                <span class="meta-pill"><i class="fas fa-dharmachakra"></i> Kind &amp; Kubernetes</span>
+                <span class="meta-pill"><i class="fas fa-scale-balanced"></i> GPL-3.0</span>
+                <span class="meta-pill"><i class="fas fa-satellite-dish"></i> TM Forum ODA</span>
+            </div>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="https://vinaykhare.github.io/tmf/notes/oda-notes.html" target="_blank" rel="noopener"
+                    class="btn btn-light text-dark btn-pill shadow-sm">
+                    <i class="fas fa-globe me-2"></i> Open Interactive Runbook
+                </a>
+                <a href="https://github.com/vinaykhare/tmf" target="_blank" rel="noopener"
+                    class="btn btn-outline-light btn-pill">
+                    <i class="fab fa-github me-2"></i> View on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container py-3">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-9 text-center">
+                    <span class="section-eyebrow">Project Focus</span>
+                    <h2 class="fw-bold mb-3">Bridging Telecom Architecture Theory &amp; Running Code</h2>
+                    <p class="text-muted mb-0">
+                        Directly aligned with my OSS/BSS career, this workspace documents real-world install gotchas,
+                        validates architecture diagrams programmatically, and builds runnable ODA components with a
+                        planned Model Context Protocol (MCP) interface layer.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-info bg-opacity-10 text-info"><i class="fas fa-circle-check"></i></div>
+                        <h5 class="fw-bold">Phase 1 Complete</h5>
+                        <p class="text-muted small mb-0">Local ODA Canvas installed on Windows 11 with Kind, Podman Desktop/WSL, Istio ingress port-forwarding, and RBAC bootstrap scripts.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-primary bg-opacity-10 text-primary"><i class="fas fa-cubes"></i></div>
+                        <h5 class="fw-bold">Phase 2: ODA Components</h5>
+                        <p class="text-muted small mb-0">Service Order Management (<code>TMFC007</code> / TMF641) and Service Catalog Management (<code>TMFC006</code> / TMF633), preparing for MCP exposure.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-success bg-opacity-10 text-success"><i class="fas fa-gears"></i></div>
+                        <h5 class="fw-bold">Runbook &amp; Diagram Checks</h5>
+                        <p class="text-muted small mb-0">Python scripts extract DOCX notes, lint CLI commands, build web JSON runbooks, and validate interactive architecture diagram geometry.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="arch-section py-5">
+        <div class="container py-3">
+            <div class="text-center mb-4">
+                <span class="section-eyebrow">System Design</span>
+                <h2 class="fw-bold mb-2">Local Canvas &amp; Documentation Pipeline</h2>
+                <p class="text-muted mx-auto" style="max-width: 700px;">
+                    Combines a local Kubernetes runtime for TM Forum ODA components with an automated docs-as-code
+                    pipeline published to GitHub Pages.
+                </p>
+            </div>
+
+            <div class="diagram-card">
+                <div class="mermaid">
+flowchart TB
+    subgraph Runtime["Local Kubernetes Lab (Windows 11 + Podman/WSL)"]
+        direction LR
+        K["Kind Cluster<br/>(kind-config.yaml)"] --> C["TMF ODA Canvas<br/>(Helm + Istio Ingress)"]
+        C --> SC["TMFC006<br/>Service Catalog (TMF633)"]
+        C --> SO["TMFC007<br/>Service Order (TMF641)"]
+        SC -.-> MCP["Planned MCP<br/>Interface Layer"]
+        SO -.-> MCP
+    end
+
+    subgraph Pipeline["Python Docs-as-Code Toolchain (tools/)"]
+        direction LR
+        SRC["ODA Notes.docx<br/>&amp; notes/runbook.md"] --> EXT["docx_extract.py &amp;<br/>docx_lint.py"]
+        SRC --> BLD["build_runbook.py &amp;<br/>check_architecture.py"]
+        EXT --> JSON["notes/extracted/<br/>runbook &amp; architecture JSON"]
+        BLD --> JSON
+        JSON --> WEB["GitHub Pages<br/>oda-notes.html"]
+    end
+                </div>
+                <p class="diagram-caption">
+                    Includes a pre-commit secret guard (<code>.githooks</code>), verified agent context (<code>AGENTS.md</code>), and milestone tracking (<code>PROGRESS.md</code>).
+                </p>
+            </div>
+
+            <div class="row g-3 mt-4 justify-content-center text-center">
+                <div class="col-auto"><span class="tech-badge"><i class="fab fa-python text-primary"></i> Python</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-dharmachakra text-info"></i> Kind / Kubernetes</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-ship text-secondary"></i> Helm &amp; Istio</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-network-wired text-success"></i> TMF633 / TMF641</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-cubes text-warning"></i> ODA TMFC006 / TMFC007</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-terminal text-dark"></i> PowerShell / Podman</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="downloads" class="py-5">
+        <div class="container py-3">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="text-center mb-4">
+                        <span class="section-eyebrow">Releases &amp; Artifacts</span>
+                        <h2 class="fw-bold mb-2">Source &amp; Packaged Releases</h2>
+                        <p class="text-muted mb-0">
+                            Clone the repo for scripts and runbook tooling, or check GitHub Releases for any packaged bundles.
+                        </p>
+                    </div>
+
+                    <div class="release-card" data-github-releases="tmf">
+                        <div class="text-center text-muted small py-2">
+                            <i class="fas fa-spinner fa-spin me-2"></i> Checking GitHub Releases...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="project-footer text-center py-4">
+        <div class="container">
+            <p class="mb-1">&copy; PROMAXBIZ | Vinay Kumar Khare</p>
+            <p class="small mb-0">
+                <a href="../../#apps">Back to Portfolio</a> &nbsp;&middot;&nbsp;
+                <a href="https://github.com/vinaykhare/tmf" target="_blank" rel="noopener">GitHub Repository</a> &nbsp;&middot;&nbsp;
+                <a href="https://vinaykhare.github.io/tmf/notes/oda-notes.html" target="_blank" rel="noopener">Interactive Runbook</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <script>mermaid.initialize({ startOnLoad: true, theme: 'neutral', securityLevel: 'strict' });</script>
+    <script src="../../js/github-releases.js"></script>
+</body>
+
+</html>

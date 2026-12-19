@@ -1,70 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Workout Minds | AI Fitness Planner</title>
     <link rel="icon" type="image/png" href="../assets/workoutminds.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #1e293b; }
-        .hero { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: white; padding: 100px 0; }
-        .feature-icon { width: 60px; height: 60px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-size: 24px; margin-bottom: 20px; }
-        .btn-custom { border-radius: 50px; padding: 12px 30px; font-weight: 600; }
-    </style>
+    <link href="../css/project.css" rel="stylesheet">
 </head>
-<body>
 
-    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+<body class="theme-workoutminds">
+
+    <nav class="navbar navbar-expand-lg project-nav sticky-top py-3">
         <div class="container">
-            <a class="navbar-brand fw-bold text-primary" href="/#apps"><i class="fas fa-arrow-left me-2"></i> Vinay Khare</a>
-            <div class="ms-auto">
-                <a href="privacypolicy" class="nav-link text-muted">Privacy Policy</a>
+            <a class="navbar-brand" href="../#apps"><i class="fas fa-arrow-left me-2"></i> Vinay Khare</a>
+            <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="privacypolicy" class="nav-link text-muted small">Privacy Policy</a>
+                <a href="https://github.com/vinaykhare/workout-minds" target="_blank" rel="noopener"
+                    class="btn btn-sm btn-primary rounded-pill px-3">
+                    <i class="fab fa-github me-1"></i> Source Code
+                </a>
             </div>
         </div>
     </nav>
 
-    <section class="hero text-center">
+    <section class="project-hero text-center">
         <div class="container">
-            <img src="../assets/workoutminds.png" alt="Workout Minds" height="80" style="border-radius: 50%" />
+            <img src="../assets/workoutminds.png" alt="Workout Minds" class="project-logo rounded-circle mb-4" />
             <h1 class="display-4 fw-bold mb-3">Workout Minds</h1>
-            <p class="lead opacity-75 mb-5 mx-auto" style="max-width: 600px;">
-                Your intelligent, local-first fitness companion. Generate dynamic workout plans using Google Gemini AI, perfectly tailored to your strength baseline, equipment, and goals.
+            <p class="lead opacity-90 mb-4 mx-auto" style="max-width: 660px;">
+                Your intelligent, local-first fitness companion built with Flutter. Generate dynamic workout plans
+                using Google Gemini AI, perfectly tailored to your strength baseline, equipment, and goals.
             </p>
-        <h2 class="display-6 fw-bold mb-3">Coming to the Google Play Store soon</h2>
+            <div class="d-flex justify-content-center gap-2 flex-wrap mb-4">
+                <span class="meta-pill"><i class="fab fa-android"></i> Android</span>
+                <span class="meta-pill"><i class="fab fa-windows"></i> Windows</span>
+                <span class="meta-pill"><i class="fas fa-scale-balanced"></i> GPL-3.0</span>
+                <span class="meta-pill" data-github-version="workout-minds"><i class="fas fa-tag"></i> Checking release...</span>
+            </div>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="https://github.com/vinaykhare/workout-minds/releases" target="_blank" rel="noopener"
+                    class="btn btn-light text-dark btn-pill shadow-sm" data-github-download-btn="workout-minds">
+                    <i class="fas fa-download me-2"></i> View Releases
+                </a>
+                <a href="https://github.com/vinaykhare/workout-minds" target="_blank" rel="noopener"
+                    class="btn btn-outline-light btn-pill">
+                    <i class="fab fa-github me-2"></i> View on GitHub
+                </a>
+            </div>
         </div>
     </section>
 
     <section class="py-5">
-        <div class="container py-5">
-            <h2 class="text-center fw-bold mb-5">Key Features</h2>
+        <div class="container py-3">
+            <div class="text-center mb-5">
+                <span class="section-eyebrow">Capabilities</span>
+                <h2 class="fw-bold mb-2">Key Features</h2>
+                <p class="text-muted mb-0">Coming to the Google Play Store soon — open source under GPL-3.0.</p>
+            </div>
             <div class="row g-4">
-                <div class="col-md-4 text-center">
-                    <div class="feature-icon bg-primary bg-opacity-10 text-primary mx-auto"><i class="fas fa-brain"></i></div>
-                    <h5 class="fw-bold">Gemini AI Plans</h5>
-                    <p class="text-muted">Stop guessing. Bring your own Gemini API key and let AI build progressive overload schedules based on your direct feedback.</p>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-primary bg-opacity-10 text-primary mx-auto"><i class="fas fa-brain"></i></div>
+                        <h5 class="fw-bold">BYOK Gemini AI Plans</h5>
+                        <p class="text-muted small mb-0">Bring your own Gemini API key and let AI build progressive overload schedules adapted to your direct feedback.</p>
+                    </div>
                 </div>
-                <div class="col-md-4 text-center">
-                    <div class="feature-icon bg-success bg-opacity-10 text-success mx-auto"><i class="fa-solid fa-cloud-arrow-up"></i></div>
-                    <h5 class="fw-bold">Google Drive Sync</h5>
-                    <p class="text-muted">Your data is yours. Securely back up and restore your completely local workout history directly from your personal Drive.</p>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-success bg-opacity-10 text-success mx-auto"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+                        <h5 class="fw-bold">Google Drive Sync</h5>
+                        <p class="text-muted small mb-0">Local-first ownership. Securely back up and restore your workout history directly through your personal Google Drive.</p>
+                    </div>
                 </div>
-                <div class="col-md-4 text-center">
-                    <div class="feature-icon bg-warning bg-opacity-10 text-warning mx-auto"><i class="fas fa-volume-up"></i></div>
-                    <h5 class="fw-bold">Voice-Guided TTS</h5>
-                    <p class="text-muted">Available in English and Hinglish. Keep your phone in your pocket while the app guides you through your active sets and rests.</p>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon bg-warning bg-opacity-10 text-warning mx-auto"><i class="fas fa-volume-up"></i></div>
+                        <h5 class="fw-bold">Voice-Guided TTS</h5>
+                        <p class="text-muted small mb-0">Available in English and Hinglish. Keep your phone aside while audio guidance cues active sets and rest intervals.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="bg-dark text-white-50 text-center py-4">
+    <section class="arch-section py-5">
+        <div class="container py-3">
+            <div class="text-center mb-4">
+                <span class="section-eyebrow">System Design</span>
+                <h2 class="fw-bold mb-2">Layered Flutter Architecture</h2>
+                <p class="text-muted mx-auto" style="max-width: 680px;">
+                    Clean separation between presentation, repositories, local persistence, and platform services so
+                    workouts work offline while optionally syncing to Google Drive.
+                </p>
+            </div>
+
+            <div class="diagram-card">
+                <div class="mermaid">
+flowchart LR
+    UI["Presentation Layer<br/>(lib/presentation)"] --> REPO["Repositories<br/>(lib/repositories)"]
+    REPO --> LOCAL["Local Persistence<br/>(lib/data/local)"]
+    REPO --> SVC["App Services<br/>(lib/services)"]
+
+    subgraph Services["Platform &amp; Cloud Services"]
+        direction TB
+        AI["Gemini AI Planner<br/>(BYOK)"]
+        DRIVE["DriveSyncService<br/>(Backup &amp; Restore)"]
+        AUDIO["WorkoutAudioHandler<br/>(English / Hinglish TTS)"]
+        SHARE["WorkoutShareService<br/>(Export / Share Plans)"]
+    end
+
+    SVC --> Services
+                </div>
+                <p class="diagram-caption">
+                    Structured with localization support (<code>l10n.yaml</code>), Firebase configuration, and local-first storage.
+                </p>
+            </div>
+
+            <div class="row g-3 mt-4 justify-content-center text-center">
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-mobile-screen text-primary"></i> Flutter &amp; Dart</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-brain text-info"></i> Google Gemini AI</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fab fa-google-drive text-success"></i> Google Drive Sync</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-language text-warning"></i> Localization (EN / Hinglish)</span></div>
+                <div class="col-auto"><span class="tech-badge"><i class="fas fa-database text-secondary"></i> Local-First Storage</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="downloads" class="py-5">
+        <div class="container py-3">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="text-center mb-4">
+                        <span class="section-eyebrow">Releases</span>
+                        <h2 class="fw-bold mb-2">Downloads &amp; Source</h2>
+                        <p class="text-muted mb-0">
+                            APK and desktop binaries will appear here automatically once published on GitHub Releases.
+                        </p>
+                    </div>
+                    <div class="release-card" data-github-releases="workout-minds">
+                        <div class="text-center text-muted small py-2">
+                            <i class="fas fa-spinner fa-spin me-2"></i> Checking GitHub Releases...
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="project-footer text-center py-4">
         <div class="container">
-            <p class="mb-2">&copy; PROMAXBIZ | Vinay Kumar Khare</p>
-            <!-- <a href="privacypolicy" class="text-white-50 text-decoration-none small">Privacy Policy</a> -->
+            <p class="mb-1">&copy; PROMAXBIZ | Vinay Kumar Khare</p>
+            <p class="small mb-0">
+                <a href="../#apps">Back to Portfolio</a> &nbsp;&middot;&nbsp;
+                <a href="privacypolicy">Privacy Policy</a> &nbsp;&middot;&nbsp;
+                <a href="https://github.com/vinaykhare/workout-minds" target="_blank" rel="noopener">GitHub Repository</a>
+            </p>
         </div>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <script>mermaid.initialize({ startOnLoad: true, theme: 'neutral', securityLevel: 'strict' });</script>
+    <script src="../js/github-releases.js"></script>
 </body>
+
 </html>
