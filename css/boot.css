@@ -4,11 +4,17 @@
     --light-bg: #f8fafc;
 }
 
+html,
+body {
+    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
+}
+
 body {
     font-family: 'Inter', sans-serif;
     color: #334155;
     scroll-behavior: smooth;
-    overflow-x: hidden;
 }
 
 /* Smooth Scrolling Sections */
@@ -17,6 +23,8 @@ section {
     min-height: 100vh;
     display: flex;
     align-items: center;
+    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 .logo-img {
